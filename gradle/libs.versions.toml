@@ -1,6 +1,6 @@
 [versions]
 kotlin-version = "2.5.0"
-devtools-ksp-version = "2.3.9"
+devtools-ksp-version = "2.3.16"
 micronaut-platform-version = "5.2.11"
 micronaut-application-version = "5.1.0"
 
