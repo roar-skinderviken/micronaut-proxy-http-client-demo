@@ -13,11 +13,11 @@ private const val GATEWAY_BASE_URL = "/gateway"
 class GatewayController(
     proxyHttpClient: ProxyHttpClient,
 ) : AbstractProxyGateway(
-    proxyHttpClient = proxyHttpClient,
-    controllerPath = GATEWAY_BASE_URL,
-    remoteHostAndPort = "localhost:8081",
-    scheme = "http"
-) {
+        proxyHttpClient = proxyHttpClient,
+        controllerPath = GATEWAY_BASE_URL,
+        remoteHostAndPort = "localhost:8081",
+        scheme = "http",
+    ) {
     /**
      * Proxy requests from port 8080 to port 8081.
      *

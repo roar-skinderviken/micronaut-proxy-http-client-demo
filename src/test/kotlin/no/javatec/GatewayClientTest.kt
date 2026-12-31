@@ -6,15 +6,15 @@ import io.micronaut.test.extensions.kotest5.annotation.MicronautTest
 
 @MicronautTest
 class GatewayClientTest(
-    gatewayClient: GatewayClient
+    gatewayClient: GatewayClient,
 ) : BehaviorSpec({
-    Given("a gateway client") {
-        When("Calling getLiveness()") {
-            val response = gatewayClient.getLiveness()
+        Given("a gateway client") {
+            When("Calling getLiveness()") {
+                val response = gatewayClient.getLiveness()
 
-            Then("I should get a response") {
-                response shouldBe "{\"status\":\"UP\"}"
+                Then("I should get a response") {
+                    response shouldBe "{\"status\":\"UP\"}"
+                }
             }
         }
-    }
-})
+    })
