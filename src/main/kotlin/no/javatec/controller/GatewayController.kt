@@ -15,7 +15,8 @@ class GatewayController(
 ) : AbstractProxyGateway(
         proxyHttpClient = proxyHttpClient,
         controllerPath = GATEWAY_BASE_URL,
-        remoteHostAndPort = "localhost:8081",
+        remoteHost = "localhost",
+        remotePort = 8081,
         scheme = "http",
     ) {
     /**
