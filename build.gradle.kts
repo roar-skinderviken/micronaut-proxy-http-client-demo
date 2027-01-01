@@ -44,13 +44,6 @@ micronaut {
     }
 }
 
-tasks.test {
-    jvmArgs(
-        "-Xshare:off",
-        "-XX:+EnableDynamicAgentLoading",
-        "-Dkotest.framework.classpath.scanning.autoscan.disable=true",
-        "-Dkotest.framework.config.fqn=io.kotest.provided.ProjectConfig",
-    )
+tasks.named<Test>("test") {
     useJUnitPlatform()
 }
-
